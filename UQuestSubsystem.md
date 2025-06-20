@@ -9,8 +9,8 @@ This is the subsystem you can access from anywhere. Here you can unlock, accept,
 
 or, given you have a quest object already:
 
-<img src="https://github.com/user-attachments/assets/a53f23e5-a9a2-418d-918f-e80ca518da3c" width="30%"></img>
-<img src="https://github.com/user-attachments/assets/b1eaab6e-4f50-4f8b-ad90-56246d0ee639" width="30%"></img>
+<img src="https://github.com/user-attachments/assets/a53f23e5-a9a2-418d-918f-e80ca518da3c" width="40%"></img>
+<img src="https://github.com/user-attachments/assets/b1eaab6e-4f50-4f8b-ad90-56246d0ee639" width="50%"></img>
 
 
 
