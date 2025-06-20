@@ -11,7 +11,7 @@ Welcome to the QuestSystem wiki!
 
 | Class | Header File | Source File |
 | ----------- | ----------- | ----------- |
-| FQuestSystemModule | [QuestSystem.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSystem.h)| [QuestSystem.cpp](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSystem.cpp)|
+| [FQuestSystemModule](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestSystemModule) | [QuestSystem.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSystem.h)| [QuestSystem.cpp](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSystem.cpp)|
 | [UQuestSubsystem](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestSubsystem) | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| [QuestSubsystem.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp)|
 | UQuestReward | [QuestReward.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestReward.h)| [QuestReward.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestReward.cpp)|
 | UQuestProgressionObject | [QuestProgressionObject.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestProgressionObject.h)| [QuestProgressionObject.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestProgressionObject.cpp)|
