@@ -3,7 +3,18 @@
 Inherits: UGameInstanceSubsystem <br>
 UCLASS Specifier: -
 
-This is the subsystem you can access from anywhere. Here you can unlock, accept, start quests. Simply get the subsystem and call any of the public functions. To unlock a new quest you can simply do one of these two things:
+This is the subsystem you can access from anywhere. Here you can unlock, accept, start quests. Simply get the subsystem and call any of the public functions. <br>For example, to unlock a new quest you can simply do one of these things:
+
+<img src="https://github.com/user-attachments/assets/cd640d8a-98e2-4f07-a1d5-bf6e4e9ed1d5" style="width:auto;"></img>
+
+or, given you have a quest object already:
+
+<img src="https://github.com/user-attachments/assets/a53f23e5-a9a2-418d-918f-e80ca518da3c" style="width:45%;"></img>
+<img src="https://github.com/user-attachments/assets/b1eaab6e-4f50-4f8b-ad90-56246d0ee639" style="width:45%;"></img>
+
+
+
+
 
 ## Members
 
@@ -63,7 +74,7 @@ This is the subsystem you can access from anywhere. Here you can unlock, accept,
     <td>GetQuestObject</td>
     <td>TSubclassOf< UQuestObject>, <br>AController*</td>
     <td>BlueprintCallable, <br>Category = "QuestSystem"</td>
-    <td></td>
+    <td>Gets the corresponding quest object based of the given class for that controller or returns null if it doesn't exist.</td>
   </tr>
   <tr>
     <td>TArray< UQuestObject*> <br>const</td>
@@ -99,7 +110,7 @@ It shouldn't happen that you have a quest object without also having the corresp
     <td>IsQuestUnlocked</td>
     <td>TSubclassOf< UQuestObject>, <br>AController*</td>
     <td>BlueprintCallable, <br>Category = "QuestSystem"</td>
-    <td>Checks whether a quest exists and not in the locked state.</td>
+    <td>Checks whether a quest exists and is not in the locked or invalid state.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
