@@ -5,7 +5,7 @@ UCLASS Specifier: -
 
 ## Members
 
- <table style="width=100%">
+ <table style="width=50%">
   <tr>
     <th>Publicity</th>
     <th>Type</th>
