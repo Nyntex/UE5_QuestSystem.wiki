@@ -21,7 +21,6 @@ Welcome to the QuestSystem wiki!
 ### Structs
 | Struct | Header File | Source File |
 | ----------- | ----------- | ----------- |
-| FQuestSystemModule | [QuestSystem.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSystem.h)| [QuestSystem.cpp](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSystem.cpp)|
 | FTArrayQuestComparator | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| [QuestSubsystem.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp)|
 | FQuestComparator | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| [QuestSubsystem.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp)|
 
