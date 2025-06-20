@@ -3,6 +3,8 @@
 Inherits: UGameInstanceSubsystem <br>
 UCLASS Specifier: -
 
+This is the subsystem you can access from anywhere. Here you can unlock, accept, start quests. Simply get the subsystem and call any of the public functions. To unlock a new quest you can simply do one of these two things:
+
 ## Members
 
  <table style="width=50%">
@@ -16,14 +18,14 @@ UCLASS Specifier: -
   </tr>
   <tr>
     <td>Public</td>
-    <td>TMap< <br>AController*, <br> FTArrayQuestComparator ></td>
+    <td>TMap< <br>AController*, <br>FTArrayQuestComparator ></td>
     <td>Quests</td>
     <td>TMap< <br>AController*, <br> FTArrayQuestComparator >()</td>
     <td>-</td>
-    <td>The container for quests per controller allowing for future introduction of multiplayer</td>
+    <td>The container for quests per controller allowing for future introduction of multiplayer.</td>
   </tr>
   <tr>
-    <td>Public</td>
+    <td>Private</td>
     <td>FQuestComparator </td>
     <td>InvalidQuestComparator</td>
     <td>FQuestComparator()</td>
@@ -201,6 +203,6 @@ It shouldn't happen that you have a quest object without also having the corresp
     <td>AddQuestComparator</td>
     <td>FQuestComparator&, <br>AController*</td>
     <td>-</td>
-    <td>Adds the given comparator to the controllers available quests</td>
+    <td>Adds the given comparator to the controllers available quests.</td>
   </tr>
 </table>
