@@ -6,7 +6,8 @@ The Quest Objective tells a quest object when it's done. A Quest Object can have
 Quest Objectives and only when every Objective is completed, except for optional objectives, they can also fail, 
 the quest is considered to be completed.
 
-The following methods should get overwritten when creating a child:
+## Inherit
+The following methods should get overwritten when inheriting from this class:
 - GetObjectiveDescription : The description that may get shown in the ui
 - Initialize : (Call Parent) Initializes the data by getting all required pointers and makes the quest ready to be started.
 - AddProgress : Adds progress towards the quest objective through the QuestProgressionObject
