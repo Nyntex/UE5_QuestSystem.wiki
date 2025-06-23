@@ -79,34 +79,28 @@ The abstract quest class to derive from when creating new quests
     <td>Gets broadcasted when the quest updates its state.</td>
   </tr>
   <tr>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
+    <td>Public</td>
+    <td>TArray< UQuestObjective* ></td>
+    <td>QuestObjectives</td>
+    <td>The objectives of the quest. The quest usually defines if it's completed or failed through these objectives.</td>
   </tr>
   <tr>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
+    <td>Public</td>
+    <td>TArray< UQuestReward* ></td>
+    <td>QuestRewards</td>
+    <td>The rewards for the quest itself, not to confuse with the rewards for the objectives.</td>
   </tr>
   <tr>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
+    <td>Public</td>
+    <td>bool</td>
+    <td>ShouldTick</td>
+    <td>Toggles if the quest should tick.</td>
   </tr>
   <tr>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
+    <td>Public</td>
+    <td>EQuestStatus</td>
+    <td>QuestStatus</td>
+    <td>The status of the quest, like locked or in progress.</td>
   </tr>
 </table>
 
