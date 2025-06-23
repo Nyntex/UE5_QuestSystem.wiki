@@ -22,14 +22,14 @@ The following methods should get overwritten when creating a child:
     <th width=50%>Description</th>
   </tr>
   <tr>
-    <td><h5>FOnObjectiveStatusUpdated</h5></td>
-    <td><h5>UQuestObjective* Modifier, <br>EQuestStatus UpdatedStatus, <br>EQuestStatus OldStatus</h5></td>
-    <td><h5>Gets broadcasted when the status of the objective changes. <br>It broadcasts it's new status, it's old status and <br>a reference to itself in case something should happen <br>when specifically this objective changes.</h5></td>
+    <td>FOnObjectiveStatusUpdated</td>
+    <td>UQuestObjective* Modifier, <br>EQuestStatus UpdatedStatus, <br>EQuestStatus OldStatus</td>
+    <td>Gets broadcasted when the status of the objective changes. <br>It broadcasts it's new status, it's old status and <br>a reference to itself in case something should happen <br>when specifically this objective changes.</td>
   </tr>
   <tr>
-    <td><h5>FOnProgressUpdated</h5></td>
-    <td><h5>UObject* ProgressAdded</h5></td>
-    <td><h5>Gets broadcasted when progress has been added to the objective. <br>Depending on the objective, like a time limit, this may get called quite often <br>so you should ensure that you really want to bind to this one.</h5></td>
+    <td>FOnProgressUpdated</td>
+    <td>UObject* ProgressAdded</td>
+    <td>Gets broadcasted when progress has been added to the objective. <br>Depending on the objective, like a time limit, this may get called quite often <br>so you should ensure that you really want to bind to this one.</td>
   </tr>
 </table>
 
@@ -43,10 +43,10 @@ The following methods should get overwritten when creating a child:
     <th width=35%>Description</th>
   </tr>
   <tr>
-    <td><h5>Public</h5></td>
-    <td><h5>TMap< AController*, FTArrayQuestComparator ></h5></td>
-    <td><h5>Quests</h5></td>
-    <td><h5>The container for quests per controller allowing for future introduction of multiplayer.</h5></td>
+    <td>Public</td>
+    <td>TMap< AController*, FTArrayQuestComparator ></td>
+    <td>Quests</td>
+    <td>The container for quests per controller allowing for future introduction of multiplayer.</td>
   </tr>
 </table>
 
