@@ -28,4 +28,4 @@ Welcome to the QuestSystem wiki!
 | Enum | Header File | Source File |
 | ----------- | ----------- | ----------- |
 | [EQuestStatus ](https://github.com/Nyntex/UE5_QuestSystem/wiki/EQuestStatus) | [QuestEnums.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestEnums.h) | ----------- |
-| EQuestEnterCommand | [QuestEnums.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestEnums.h) | ----------- |
+| [EQuestEnterCommand ](https://github.com/Nyntex/UE5_QuestSystem/wiki/EQuestEnterCommand) | [QuestEnums.h](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestEnums.h) | ----------- |
