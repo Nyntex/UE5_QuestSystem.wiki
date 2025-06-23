@@ -137,7 +137,7 @@ The following methods should get overwritten when inheriting from this class:
     <td>void</td>
     <td>UpdateStatus</td>
     <td>EQuestStatus NewStatus</td>
-    <td>Checks whether the objective status should change and if it should it will also broadcast the corresponding delegate. This gets usually called when progress is added.</td>
+    <td>Checks whether the objective status should change and if it should it will also broadcast the corresponding delegate. This gets usually called when progress is added. Should get overwritten when inheriting and when you do, ensure that you call the parent only when the update should succeed.</td>
   </tr>
   <tr>
     <td>bool <br>const</td>
