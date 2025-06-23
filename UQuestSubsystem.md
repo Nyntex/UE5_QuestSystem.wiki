@@ -18,7 +18,7 @@ or, given you have a quest object already:
 
 ## Members
 
- <table style="width=50%">
+ <table>
   <tr>
     <th>Publicity</th>
     <th>Type</th>
