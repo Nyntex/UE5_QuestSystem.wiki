@@ -30,7 +30,7 @@ The abstract quest class to derive from when creating new quests
   <tr>
     <td>FOnQuestProgressUpdated</td>
     <td>UQuestObject* Quest, <br>TArray< UQuestObjective* >& QuestObjectives, <br>UQuestProgressionObject* Progress</td>
-    <td>-</td>
+    <td>Gets broadcasted when an objective receives progress.</td>
   </tr>
 </table>
 
