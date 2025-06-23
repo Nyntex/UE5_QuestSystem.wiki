@@ -6,7 +6,7 @@ UENUM Specifier: BlueprintType
 The status a quest or quest objective can have.
 
 ``` c++
-enum EQuestEnterCommand
+enum class EQuestEnterCommand : uint8
 {
 	UNLOCK,
 	ACCEPT,
