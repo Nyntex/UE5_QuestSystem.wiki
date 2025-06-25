@@ -32,6 +32,8 @@ public:
 
 	virtual void ForceStatus_Implementation(EQuestStatus NewStatus) override;
 
+	virtual bool TryStartObjective_Implementation(UQuestObject* Quest) override;
+
 	virtual void StartObjective_Implementation(UQuestObject* Quest) override;
 
 	virtual void TickObjective_Implementation(UQuestObject* Quest, float DeltaTime) override;
