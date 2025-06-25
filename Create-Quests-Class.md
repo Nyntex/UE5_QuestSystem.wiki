@@ -2,8 +2,6 @@ You usually won't need to create children of UQuestObjects in c++, but if you wa
 Usually you would create children in blueprints and change the quest using the quest rewards and quest objectives.
 What you can do, when overwriting the quest, is add behavior for other systems, like game modifiers that change when a specific quest is running, for example a damage amplifier for enemies or changes to the weather which do not relate to quest objectives.
 
-# (optional) Create your own quest class
-
 ### A. C++
 
 The examples will use Rider IDE, so if you use Visual Studio the steps might be a little bit different. <br>
