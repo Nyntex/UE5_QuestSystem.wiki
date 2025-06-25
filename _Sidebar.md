@@ -1,4 +1,20 @@
 - Home
-  - Guides
-    - Create Quests
-      - Create Quest Class
+  - [Guides](https://github.com/Nyntex/UE5_QuestSystem/wiki#guides)
+    - [Create quests](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests)
+      - [Create Quest Class](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests-Class)
+      - [Create objectives](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Objective)
+      - [Create rewards](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Rewards)
+  - [Class Reference](https://github.com/Nyntex/UE5_QuestSystem/wiki#reference)
+    - [Classes](https://github.com/Nyntex/UE5_QuestSystem/wiki#classes)
+      - [FQuestSystemModule](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestSystemModule)
+      - [UQuestSubsystem](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestSubsystem)
+      - [UQuestReward](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestReward)
+      - [UQuestProgressionObject](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestProgressionObject)
+      - [UQuestObjective](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestObjective)
+      - [UQuestObject](https://github.com/Nyntex/UE5_QuestSystem/wiki/UQuestObject)
+    - [Structs](https://github.com/Nyntex/UE5_QuestSystem/wiki#structs)
+      - [FTArrayQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FTArrayQuestComparator)
+      - [FQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestComparator)
+    - [Enums](https://github.com/Nyntex/UE5_QuestSystem/wiki#enums)
+      - [EQuestStatus](https://github.com/Nyntex/UE5_QuestSystem/wiki/EQuestStatus)
+      - [EQuestEnterCommand](https://github.com/Nyntex/UE5_QuestSystem/wiki/EQuestEnterCommand)
