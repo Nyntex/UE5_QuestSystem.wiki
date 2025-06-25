@@ -33,5 +33,5 @@ public:
 
 ### B. Blueprint
 
-![image](https://github.com/user-attachments/assets/5447c074-d449-47c9-b366-50de3f637ad5)
-![image](https://github.com/user-attachments/assets/c373a9cc-0d88-4c88-a6b0-dcf8be7706c1)
+<img src="https://github.com/user-attachments/assets/5447c074-d449-47c9-b366-50de3f637ad5" width=40%></img>
+<img src="https://github.com/user-attachments/assets/c373a9cc-0d88-4c88-a6b0-dcf8be7706c1" width=40%></img>
