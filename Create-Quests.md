@@ -15,7 +15,7 @@ Now we do the blueprint part of the "Create Quest Class"-guide, use for this the
 For us the graph is not interesting, we only need the details panel which should look somewhat like this:
 <img src="https://github.com/user-attachments/assets/65251839-47b3-4704-9e29-e565301b65c1" width=40%></img>
 
-Here you can already guess what we are going to do. Press the + icon for quest objectives and choose your quest objective for this quest. You can have an unlimited amount of these per quest, but you usually won't have more than like 4 per quest. <br>
+Here you can already guess what we are going to add. Press the + icon for quest objectives and choose your quest objective for this quest. You can have an unlimited amount of these per quest, but you usually won't have more than like 4 per quest. <br>
 With our objective selected we can expand the details panel a bit and see all the exposed variables of our objective. That's where you'd change things like the time limit, amount of monsters the player needs to kill and things like that. In my case I created an objective that is just a time limit, and if this objective fails the whole quest fails:
 
 <img src="https://github.com/user-attachments/assets/aaafd033-2ef8-4b39-9d59-a0330934f36f" width=40%></img>
