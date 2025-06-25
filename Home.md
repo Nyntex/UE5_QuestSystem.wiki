@@ -22,8 +22,8 @@ Welcome to the QuestSystem wiki!
 ### Structs
 | Struct | Header File | Source File |
 | ----------- | ----------- | ----------- |
-| [FTArrayQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FTArrayQuestComparator) | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| [QuestSubsystem.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp)|
-| [FQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestComparator) | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| [QuestSubsystem.cpp ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp)|
+| [FTArrayQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FTArrayQuestComparator) | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| ----------- |
+| [FQuestComparator](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestComparator) | [QuestSubsystem.h ](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h)| ----------- |
 
 ### Enums
 | Enum | Header File | Source File |
