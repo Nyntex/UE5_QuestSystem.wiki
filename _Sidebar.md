@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/Nyntex/UE5_QuestSystem/wiki)
   - [Guides](https://github.com/Nyntex/UE5_QuestSystem/wiki#guides)
     - [Create quests](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests)
       - [Create Quest Class](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests-Class)
