@@ -50,11 +50,11 @@ public:
 
 1. You can create an object of type QuestObject:
 
-![image](https://github.com/user-attachments/assets/82549570-f93d-457a-8df9-60beb278be24)
+<img src="https://github.com/user-attachments/assets/82549570-f93d-457a-8df9-60beb278be24" width=40%></img>
 
 2. Overwrite the functions you want to change:
 
-![image](https://github.com/user-attachments/assets/0cc9d8e1-fd8c-41a7-a804-121a41f120aa)
+<img src="https://github.com/user-attachments/assets/0cc9d8e1-fd8c-41a7-a804-121a41f120aa" width=40%></img>
 
 
 
