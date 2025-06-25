@@ -1,11 +1,11 @@
 Welcome to the QuestSystem wiki!
 
 # Guides
-- [Create quests](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests)
+- [Create Quests](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests)
   - [Create Quest Class](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests-Class)
-  - [Create objectives](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Objective)
-  - [Create rewards](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Rewards)
-- Start quests and add progress
+  - [Create Objectives](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Objective)
+  - [Create Rewards](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Rewards)
+- [Start Quests and add Progress](https://github.com/Nyntex/UE5_QuestSystem/wiki/Start-Quests-and-add-progress)
 
 # Reference
 ### Classes
