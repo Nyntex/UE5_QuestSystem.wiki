@@ -1,4 +1,4 @@
-# Source: [Header](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h) | [Cpp](https://github.com/Nyntex/UE5_QuestSystem/blob/main/Plugins/QuestSystem/Source/QuestSystem/Private/QuestSubsystem.cpp) 
+# Source: [Header](https://github.com/Nyntex/UE5_QuestSystem/blob/d00734ddd351b3b842e2df00842afafb8332e1f9/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h#L38) |
 
 Inherits: -<br>
 USTRUCT specifier: -<br>
