@@ -30,3 +30,7 @@ To add a reward to the objective you simply click the + icon in the objective re
 <img src="https://github.com/user-attachments/assets/7f072126-e6ac-4249-ac72-776466cf9e32" width=40%></img>
 
 Now we can expand the reward and change what is rewarded, I could unlock any quest from here, that's where you'd change the items or the amount of xp and gold the player would receive for completing this objective or quest.
+
+---
+
+The quest is complete now and we can create the next one, we can reuse all the rewards and objectives and change them for each quest individually without having to create these for each quest anew.
