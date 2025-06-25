@@ -1,7 +1,7 @@
 Welcome to the QuestSystem wiki!
 
 # Guides
-- [Create quests]()
+- [Create quests](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests)
   - [Create Quest Class](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests-Class)
   - [Create objectives](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Objective)
   - [Create rewards](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Rewards)
