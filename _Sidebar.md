@@ -4,6 +4,7 @@
       - [Create Quest Class](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quests-Class)
       - [Create objectives](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Objective)
       - [Create rewards](https://github.com/Nyntex/UE5_QuestSystem/wiki/Create-Quest-Rewards)
+    - [Start quests and add progress](https://github.com/Nyntex/UE5_QuestSystem/wiki/Start-Quests-and-add-progress)
   - [Class Reference](https://github.com/Nyntex/UE5_QuestSystem/wiki#reference)
     - [Classes](https://github.com/Nyntex/UE5_QuestSystem/wiki#classes)
       - [FQuestSystemModule](https://github.com/Nyntex/UE5_QuestSystem/wiki/FQuestSystemModule)
