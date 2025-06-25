@@ -1,0 +1,1 @@
+# Source: [Header](https://github.com/Nyntex/UE5_QuestSystem/blob/d00734ddd351b3b842e2df00842afafb8332e1f9/Plugins/QuestSystem/Source/QuestSystem/Public/QuestSubsystem.h#L15)
