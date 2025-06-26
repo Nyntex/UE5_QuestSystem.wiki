@@ -3,7 +3,12 @@
 Inherits: UObject<br>
 UCLASS specifier: Category="QuestSystem|Quest|Objective|Progressor",Abstract, Blueprintable, BlueprintType, meta=(EditInlineNew=true), DefaultToInstanced<br>
 
-Every quest objective will have it's own quest progression object that gets used to add progress. You may be able to use the same progression object for multiple types of objectives, however the "ObjectiveToProgress" must be replaced in order for the correct objective to receive progress.
+Every quest objective may have it's own quest progression object or share one with a few others that match the data, that gets used to add progress. You may be able to use the same progression object for multiple types of objectives, however the "ObjectiveToProgress" must be replaced in order for the correct objective to receive progress.
+
+But what is it used for?
+Depending on the use case it might not be a smart way to let quests handle their progression themselves, for example an objective where you need to eliminate a certain number of very specific enemies. These enemies may spawn in over time so instead of letting the quest search for these enemies the whole time and bind to kill events these enemies may just send a progress command to the quest system which then handles the progression of all quests that rely on this exact (or not exact) enemy to be killed.
+This does mean that you don't have to use this if you think that's too much of a hassle, you can let the objectives completely update themselves and connect them with your other systems which suits you more.
+
 
 ## Member
 
