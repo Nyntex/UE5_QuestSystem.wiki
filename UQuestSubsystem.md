@@ -28,11 +28,11 @@ or, given you have a quest object already:
   </tr>
   <tr>
     <td>Public</td>
-    <td>TMap< <br>AController*, <br>FTArrayQuestComparator ></td>
+    <td>TMap< <br>FString, <br>FTArrayQuestComparator ></td>
     <td>Quests</td>
-    <td>TMap< <br>AController*, <br> FTArrayQuestComparator >()</td>
+    <td>TMap< <br>FString, <br> FTArrayQuestComparator >()</td>
     <td>-</td>
-    <td>The container for quests per controller allowing for future introduction of multiplayer.</td>
+    <td>The container for quests per ID allowing for future introduction of multiplayer.</td>
   </tr>
   <tr>
     <td>Private</td>
@@ -68,26 +68,26 @@ or, given you have a quest object already:
   <tr>
     <td>UQuestObject* <br>const</td>
     <td>GetQuestObject</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
-    <td>Gets the corresponding quest object based of the given class for that controller or returns null if it doesn't exist.</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
+    <td>Gets the corresponding quest object based of the given class for that ID or returns null if it doesn't exist.</td>
   </tr>
   <tr>
     <td>TArray< UQuestObject*> <br>const</td>
     <td>GetQuestObjects</td>
-    <td>AController*</td>
-    <td>Returns the array containing all quests that have been created for that controller.</td>
+    <td>FString</td>
+    <td>Returns the array containing all quests that have been created for that ID.</td>
   </tr>
   <tr>
-    <td>AController* <br>const</td>
+    <td>FString <br>const</td>
     <td>GetQuestOwner</td>
     <td>TSubclassOf< UQuestObject></td>
-    <td>Returns the first controller that has the specified quest class as an existing quest. Existing means it has been created through any means, so the quest could still be locked and not available to that controller.</td>
+    <td>Returns the first ID that has the specified quest class as an existing quest. Existing means it has been created through any means, so the quest could still be locked and not available to that ID.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
     <td>UnlockQuest</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
-    <td>Unlocks the given quest. If the quest does not exist it gets created for the corresponding controller and this quest also gets unlocked directly.</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
+    <td>Unlocks the given quest. If the quest does not exist it gets created for the corresponding ID and this quest also gets unlocked directly.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
@@ -99,14 +99,14 @@ It shouldn't happen that you have a quest object without also having the corresp
   <tr>
     <td>bool <br>const</td>
     <td>IsQuestUnlocked</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
     <td>Checks whether a quest exists and is not in the locked or invalid state.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
     <td>AcceptQuest</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
-    <td>Tries to accept the given quest. If the quest does not exist it gets created for the corresponding controller, since this is a new comparator it must first be unlocked.</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
+    <td>Tries to accept the given quest. If the quest does not exist it gets created for the corresponding ID, since this is a new comparator it must first be unlocked.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
@@ -117,8 +117,8 @@ It shouldn't happen that you have a quest object without also having the corresp
   <tr>
     <td>UQuestObject*</td>
     <td>InitalizeQuest</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
-    <td>Tries to initialize the given quest and makes it ready to be started. If the quest does not exist it gets created for the corresponding controller, since this is a new comparator it must first be unlocked.</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
+    <td>Tries to initialize the given quest and makes it ready to be started. If the quest does not exist it gets created for the corresponding ID, since this is a new comparator it must first be unlocked.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
@@ -129,8 +129,8 @@ It shouldn't happen that you have a quest object without also having the corresp
   <tr>
     <td>UQuestObject*</td>
     <td>StartQuest</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*</td>
-    <td>Tries to start the given quest. If the quest does not exist it gets created for the corresponding controller, since this is a new comparator it must first be unlocked.</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString</td>
+    <td>Tries to start the given quest. If the quest does not exist it gets created for the corresponding ID, since this is a new comparator it must first be unlocked.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
@@ -141,20 +141,20 @@ It shouldn't happen that you have a quest object without also having the corresp
   <tr>
     <td>void</td>
     <td>AddProgress</td>
-    <td>AController*, <br>UQuestProgressionObject*, <br>TSubclassOf< UQuestObject></td>
-    <td>Tries to add progress to the given quest class for the given controller. This progress can be anything specified in the object itself.</td>
+    <td>FString, <br>UQuestProgressionObject*, <br>TSubclassOf< UQuestObject></td>
+    <td>Tries to add progress to the given quest class for the given ID. This progress can be anything specified in the object itself.</td>
   </tr>
   <tr>
     <td>UQuestObject*</td>
     <td>ApplyCommandToQuest</td>
-    <td>TSubclassOf<UQuestObject>, <br>AController*, <br>EQuestEnterCommand</td>
-    <td>Uses the command to let a quest enter a specific state, like unlocked, starting or in progress. If the quest does not exist it gets created for the corresponding controller, since this is a new comparator it will only be unlocked if used with the unlocked command.</td>
+    <td>TSubclassOf<UQuestObject>, <br>FString, <br>EQuestEnterCommand</td>
+    <td>Uses the command to let a quest enter a specific state, like unlocked, starting or in progress. If the quest does not exist it gets created for the corresponding ID, since this is a new comparator it will only be unlocked if used with the unlocked command.</td>
   </tr>
   <tr>
     <td>bool</td>
-    <td>EnsureControllerEntryExists</td>
-    <td>AController*</td>
-    <td>Checks if the entry for the given controller exists and if not creates it, then returns whether the controller entry is valid.</td>
+    <td>EnsurePlayerEntryExists</td>
+    <td>FString</td>
+    <td>Checks if the entry for the given ID exists and if not creates it, then returns whether the ID entry is valid.</td>
   </tr>
   <tr>
     <td>void</td>
@@ -176,20 +176,20 @@ It shouldn't happen that you have a quest object without also having the corresp
   </tr>
   <tr>
     <td>FQuestComparator&</td>
-    <td>GetQuestComparatorForController</td>
-    <td>TSubclassOf< UQuestObject>, <br>const AController*</td>
-    <td>Tries to receive the quest comparator containing the quest object for the specified controller.</td>
+    <td>GetQuestComparatorForPlayer</td>
+    <td>TSubclassOf< UQuestObject>, <br>const FString</td>
+    <td>Tries to receive the quest comparator containing the quest object for the specified ID.</td>
   </tr>
   <tr>
     <td>FQuestComparator</td>
     <td>CreateNewComparator</td>
-    <td>TSubclassOf< UQuestObject>, <br>AController*, <br>bool</td>
+    <td>TSubclassOf< UQuestObject>, <br>FString, <br>bool</td>
     <td>Creates a new comparator to add to the quests container.</td>
   </tr>
   <tr>
     <td>bool</td>
     <td>AddQuestComparator</td>
-    <td>FQuestComparator&, <br>AController*</td>
-    <td>Adds the given comparator to the controllers available quests.</td>
+    <td>FQuestComparator&, <br>FString</td>
+    <td>Adds the given comparator to the IDs available quests.</td>
   </tr>
 </table>
