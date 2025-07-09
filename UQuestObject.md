@@ -50,8 +50,8 @@ The abstract quest class to derive from when creating new quests
   </tr>
   <tr>
     <td>Public</td>
-    <td>AController*</td>
-    <td>QuestOwningController</td>
+    <td>FString</td>
+    <td>QuestOwner</td>
     <td>The controller owning this quest.</td>
   </tr>
   <tr>
